@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Bags - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: maroon;
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #4b1c1c;
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .section {
+            padding: 40px;
+        }
+
+        .section h2 {
+            color: maroon;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 15px;
+        }
+
+        /* Brand Page Styles */
+        .container {
+            display: flex;
+            padding: 40px;
+            gap: 40px;
+        }
+
+        aside {
+            width: 200px;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside ul li {
+            margin-bottom: 10px;
+        }
+
+        aside ul li a {
+            color: maroon;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .brand-products {
+            flex: 1;
+        }
+
+        .category {
+            margin-bottom: 30px;
+        }
+
+        .category h3 {
+            color: #4b1c1c;
+            margin-bottom: 15px;
+        }
+
+        .category .cards {
+            gap: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- HOME PAGE -->
+    <header>
+        <h1>Luxury Women's Bags</h1>
+    </header>
+
+    <nav>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Brands</a>
+            <a href="#">Categories</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Discover Elegant Bags from Top Brands</h1>
+    </div>
+
+    <section class="section">
+        <h2>Latest Bags</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Gucci Bag">
+                <h3>Gucci Leather Tote</h3>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Prada Bag">
+                <h3>Prada Shoulder Bag</h3>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Louis Vuitton Bag">
+                <h3>Louis Vuitton Speedy</h3>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/300x200" alt="Chanel Bag">
+                <h3>Chanel Quilted Flap</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRAND PAGE -->
+    <div class="container">
+        <aside>
+            <h3>Brands</h3>
+            <ul>
+                <li><a href="#">Gucci</a></li>
+                <li><a href="#">Prada</a></li>
+                <li><a href="#">Louis Vuitton</a></li>
+                <li><a href="#">Chanel</a></li>
+            </ul>
+        </aside>
+
+        <div class="brand-products">
+            <div class="category">
+                <h3>Handbags</h3>
+                <div class="cards">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" alt="">
+                        <h3>Gucci Mini Bag</h3>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" alt="">
+                        <h3>Gucci Top Handle</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="category">
+                <h3>Crossbody Bags</h3>
+                <div class="cards">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/300x200" alt="">
+                        <h3>Gucci Soho Crossbody</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
